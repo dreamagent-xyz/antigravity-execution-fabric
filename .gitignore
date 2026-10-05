@@ -1,0 +1,11 @@
+.venv/
+private/
+workspaces/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+*.sqlite3*
+*.key
+*.pem

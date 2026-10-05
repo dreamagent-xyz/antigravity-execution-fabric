@@ -1,0 +1,291 @@
+{
+  "cli_version": "1.2.16",
+  "worker_count": 10,
+  "tools": [
+    "system_status",
+    "discover_antigravity_capabilities",
+    "list_workers",
+    "get_worker",
+    "create_worker",
+    "start_worker",
+    "stop_worker",
+    "restart_worker",
+    "remove_worker",
+    "set_worker_model",
+    "assign_worker_skills",
+    "clear_worker_skills",
+    "execute_task",
+    "send_followup",
+    "get_task_status",
+    "get_task_result",
+    "cancel_task",
+    "get_worker_logs",
+    "list_worker_artifacts",
+    "get_artifact_metadata",
+    "fetch_artifact",
+    "fetch_task_artifact",
+    "list_skills",
+    "get_skill",
+    "register_skill",
+    "delete_skill",
+    "health_check"
+  ],
+  "tasks": [
+    {
+      "id": "task_f46499428a08470aabde5680a4aaef43",
+      "worker_id": "real-worker-1",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-1_1"
+      ],
+      "skill_checksums": [
+        "42faaf6aba2ec01bd4950d58f95762540c60bc2f9a413aed5f815b70cf666c4e"
+      ],
+      "started_at": "2026-10-05T17:05:05.981536+00:00",
+      "finished_at": "2026-10-05T17:05:39.883141+00:00",
+      "duration_ms": 33903,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "hello.txt"
+      ]
+    },
+    {
+      "id": "task_90470fddbddc47a089cbaacfb15f7d2e",
+      "worker_id": "real-worker-2",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-2_1"
+      ],
+      "skill_checksums": [
+        "4329cb3b6b4847b524ad8e44c854ccd3862c1128864b747f7b967b087df67a46"
+      ],
+      "started_at": "2026-10-05T17:05:06.012315+00:00",
+      "finished_at": "2026-10-05T17:05:48.442388+00:00",
+      "duration_ms": 42431,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-2.txt"
+      ]
+    },
+    {
+      "id": "task_031607f28e804c8e96a38ef23652f9c6",
+      "worker_id": "real-worker-3",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-3_1"
+      ],
+      "skill_checksums": [
+        "78979275594a148d4f5b289778ced56c3b235f30c58e88edb053f6659e840108"
+      ],
+      "started_at": "2026-10-05T17:05:06.053471+00:00",
+      "finished_at": "2026-10-05T17:05:57.393299+00:00",
+      "duration_ms": 51342,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-3.txt"
+      ]
+    },
+    {
+      "id": "task_d27d84e468db4712a35e9513dd263a41",
+      "worker_id": "real-worker-4",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-4_1"
+      ],
+      "skill_checksums": [
+        "a68db16eee90015699f90e43ffeb049356cf41dac6393bbe12224404cb426655"
+      ],
+      "started_at": "2026-10-05T17:05:06.076140+00:00",
+      "finished_at": "2026-10-05T17:06:04.385423+00:00",
+      "duration_ms": 58311,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-4.txt"
+      ]
+    },
+    {
+      "id": "task_b2ea78062825408e8f92a60c8d924e9d",
+      "worker_id": "real-worker-5",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-5_1"
+      ],
+      "skill_checksums": [
+        "f2c7fe093aaf2a231a4a18f7671e26bda035cfe0b73f160d05c259e3ae92f29e"
+      ],
+      "started_at": "2026-10-05T17:05:06.148533+00:00",
+      "finished_at": "2026-10-05T17:05:51.468456+00:00",
+      "duration_ms": 45322,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-5.txt"
+      ]
+    },
+    {
+      "id": "task_17aeed1905a64cd6bf4391319cf8d488",
+      "worker_id": "real-worker-6",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-6_1"
+      ],
+      "skill_checksums": [
+        "2657e861744a40238d5abfba379a5a724727991a47baba0ac9e311c536d61e4d"
+      ],
+      "started_at": "2026-10-05T17:05:06.208197+00:00",
+      "finished_at": "2026-10-05T17:05:54.454222+00:00",
+      "duration_ms": 48249,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-6.txt"
+      ]
+    },
+    {
+      "id": "task_2d5c6dee2f574d93ab8072c06d8bbddb",
+      "worker_id": "real-worker-7",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-7_1"
+      ],
+      "skill_checksums": [
+        "0a355b1688578b32d9655d8d72c6f1847f2d8167021941c85236b531366c41c7"
+      ],
+      "started_at": "2026-10-05T17:05:06.283861+00:00",
+      "finished_at": "2026-10-05T17:06:06.418378+00:00",
+      "duration_ms": 60137,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-7.txt"
+      ]
+    },
+    {
+      "id": "task_ec793d08d2cb42ce8473ea7e1e76b13e",
+      "worker_id": "real-worker-8",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-8_1"
+      ],
+      "skill_checksums": [
+        "eeb3b7f05c4bf9b5cee1887c2b23355815e2bfb25e1388c03e16aeba26cfc7d3"
+      ],
+      "started_at": "2026-10-05T17:05:06.375902+00:00",
+      "finished_at": "2026-10-05T17:06:00.234428+00:00",
+      "duration_ms": 53861,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-8.txt"
+      ]
+    },
+    {
+      "id": "task_4dace60ad37748a8815acfa9e42d3d19",
+      "worker_id": "real-worker-9",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-9_1"
+      ],
+      "skill_checksums": [
+        "a12124d3ed690fbf0e99a4ce093466f1dc576e4399b90b5f5153dab63b90f23d"
+      ],
+      "started_at": "2026-10-05T17:05:06.455721+00:00",
+      "finished_at": "2026-10-05T17:05:57.420337+00:00",
+      "duration_ms": 50966,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-9.txt"
+      ]
+    },
+    {
+      "id": "task_5d358f2867a54db7887e74940a674ba6",
+      "worker_id": "real-worker-10",
+      "status": "SUCCEEDED",
+      "requested_model": "gemini-3.8-flash-high",
+      "effective_model": "gemini-3.8-flash-high",
+      "model_verified": true,
+      "skill_ids": [
+        "exact-text-10_1"
+      ],
+      "skill_checksums": [
+        "87229ef5a495e6f83cddb1983acda1b307df85eeb95515288f40f68296944604"
+      ],
+      "started_at": "2026-10-05T17:05:06.538869+00:00",
+      "finished_at": "2026-10-05T17:05:50.965442+00:00",
+      "duration_ms": 44427,
+      "content_verified": true,
+      "hash_verified": true,
+      "worker_verified": true,
+      "artifact_paths": [
+        "worker-10.txt"
+      ]
+    }
+  ],
+  "advanced": {
+    "skill_context_verified": true,
+    "isolation": {
+      "uid": 1005,
+      "host_root_visible": false,
+      "other_home_visible": false,
+      "cwd": "/workspace"
+    },
+    "isolation_verified": true,
+    "followup_content_verified": true,
+    "followup_hash_verified": true,
+    "same_session_verified": true
+  },
+  "alternate_model": "gemini-3.8-flash-medium",
+  "followup_session_verified": true,
+  "configuration_parser_verified": true,
+  "configuration_top_level_keys": [
+    "mcpServers"
+  ],
+  "lifecycle": {
+    "cancel_status": "CANCELLED",
+    "deadline_status": "TIMED_OUT",
+    "third_model": "gemini-3.8-flash-low",
+    "third_model_verified": true,
+    "healthy_after": true
+  }
+}
